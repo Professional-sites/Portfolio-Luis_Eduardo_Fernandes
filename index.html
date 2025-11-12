@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Luis Eduardo Fernandes | Desenvolvedor Full-Stack & Músico</title>
+  <meta name="description" content="Desenvolvedor Web Full-Stack & Músico. UX/UI moderna, código limpo e foco em resultados. Portfólio com projetos reais e ideias de alto impacto." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <style>
+  /*proj-grid-fix*/
+  #projetos .grid { display:grid; gap:20px; grid-template-columns: repeat(3, minmax(0,1fr)); }
+  #projetos .thumb img { width:100%; height:auto; object-fit:cover; display:block; }
+  @media (max-width:900px){
+    #projetos .grid { grid-template-columns: 1fr; }
+  }
+  </style>
+
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="logo">Luis <span class="badge">Eduardo</span> Fernandes</div>
+      <nav class="menu">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#ideias">Ideias</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button class="hamb btn" aria-label="Menu">Menu</button>
+    </div>
+  </header>
+
+  <main id="inicio" class="container hero">
+    <div>
+      <h1>Desenvolvedor Web <span class="badge">Full-Stack</span> & Músico</h1>
+      <p class="lead">
+        Crio plataformas e experiências web completas: do conceito ao deploy. Minha entrega combina arquitetura clara,
+        front-end moderno, back-end leve, integrações (pagamentos, automações, Firebase), SEO técnico e performance.
+        O foco é construir sites <strong>bonitos, rápidos e que geram resultado</strong> — com UX/UI impecável.
+      </p>
+      <div style="margin-top:14px">
+        <a class="btn" href="https://api.whatsapp.com/send?phone=5541998022655&text=Ol%C3%A1%2C%20vim%20pelo%20portf%C3%B3lio%20e%20quero%20um%20site." target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </div>
+    </div>
+    <div class="photo"><img src="assets/img/profile.jpg" alt="Foto de perfil" / style="width:100%;height:auto;object-fit:cover;"></div>
+  </main>
+
+  <section id="sobre" class="container section">
+    <h2>Sobre mim</h2>
+    <p class="lead">
+      Sou <strong>full-stack</strong> focado em produtos web de alto impacto: landing pages de conversão, sites institucionais,
+      catálogos com painel admin e lojas leves. Trabalho com <strong>HTML/CSS/JS moderno</strong>, <strong>Firebase (Auth/Firestore/Storage)</strong>,
+      <strong>SEO on-page</strong> e <strong>Core Web Vitals</strong>. Integro Kiwify, Pix/WhatsApp e faço deploy estático (GitHub Pages).
+      Além do código, trago uma visão de <strong>UX/UI</strong> e direção visual: tipografia, microinterações e responsividade impecável.
+    </p>
+  </section>
+
+  <section id="habilidades" class="container section">
+    <h2>Habilidades</h2>
+    <div class="grid grid-3">
+      <div class="card">
+        <div class="body">
+          <div class="title">Front-end</div>
+          <p class="desc">HTML5 semântico, CSS (Grid/Flex, animações), JS ES6+, acessibilidade e SEO técnico. Componentes leves, padrões BEM/utility e otimização de imagens.</p>
+          <div class="pills"><span class="pill">HTML5</span><span class="pill">CSS3</span><span class="pill">JavaScript</span><span class="pill">Acessibilidade</span><span class="pill">SEO</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="body">
+          <div class="title">Back-end & Dados</div>
+          <p class="desc">Firebase (Auth, Firestore, Storage), regras de segurança, estrutura de coleções e integrações (Kiwify/WhatsApp/APIs). Persistência leve e segura.</p>
+          <div class="pills"><span class="pill">Firebase</span><span class="pill">Auth</span><span class="pill">Firestore</span><span class="pill">Storage</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="body">
+          <div class="title">Arquitetura & Deploy</div>
+          <p class="desc">Planejamento de rotas/sitemap, versionamento, CI/CD simples e deploy estático (GitHub Pages) e hospedagens comuns. Performance e Core Web Vitals.</p>
+          <div class="pills"><span class="pill">Sitemap</span><span class="pill">CI/CD</span><span class="pill">GitHub Pages</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projetos" class="container section">
+<div class="grid grid-3">
+<article class="card">
+            <img class="project-thumb" src="assets/img/orig_projeto-casamento.jpg" alt="Imagem genérica de casamento com alianças e flores" loading="lazy"/>
+            <h3>Casamento Marilia & Huesley</h3>
+            <p>Site elegante e responsivo criado para compartilhar detalhes da cerimônia, lista de presentes e confirmação de presença.</p>
+            <div class="tags"><span class="tag">Casamento</span><span class="tag">Web Design</span><span class="tag">Responsivo</span><span class="tag">HTML/CSS/JS</span></div>
+            <a class="btn" href="https://luisedu78.github.io/Casamento-Huesley-e-Marilia25/" target="_blank" rel="noopener">Visualizar projeto</a>
+          </article>
+<article class="card">
+            <img class="project-thumb" src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1200&auto=format&fit=crop" alt="Imagem genérica de fones e mesa de som em estúdio" loading="lazy"/>
+            <h3>Music Class</h3>
+            <p>Plataforma musical para aulas e portfólio: identidade sonora, navegação clara e visual envolvente.</p>
+            <div class="tags"><span class="tag">Música</span><span class="tag">Plataforma</span><span class="tag">Responsivo</span><span class="tag">Branding</span></div>
+            <a class="btn" href="https://luisedu78.github.io/Music-Class/" target="_blank" rel="noopener">Visualizar projeto</a>
+          </article>
+
+<article class="card">
+  <div class="thumb"><img src="assets/img/nilseg-card.jpg" alt="Nilseg Seguros"></div>
+  <div class="body">
+    <div class="title">Nilseg Seguros — Landing de Cotação</div>
+    <p class="desc">Landing leve para captação e cotação de seguros, com CTAs claros e foco em confiança.</p>
+    <div class="pills"><span class="pill">HTML5</span><span class="pill">CSS3</span><span class="pill">JavaScript</span></div>
+    <div style="margin-top:12px"><a class="btn" href="https://professional-sites.github.io/Nilseg-Seguradora/" target="_blank" rel="noopener">Ver site</a></div>
+  </div>
+</article>
+
+</div>
+</section>
+
+  <section id="ideias" class="container section">
+    <h2>Ideias de Projetos</h2>
+    
+<div class="grid grid-2">
+  <article class="card">
+    <div class="thumb"><img src="assets/img/ideia-barbearia-FIX.jpg" alt="Barbearia Premium" style="width:100%;height:auto;object-fit:cover;"></div>
+    <div class="body">
+      <div class="title">Barbearia Premium — Agendamentos Online</div>
+      <p class="desc">Base para barbearias com agenda online, serviços, equipe e FAQ. Conversão local com CTA “Agendar agora”.</p>
+      <div class="pills"><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JS</span></div>
+      <div style="margin-top:12px"><a class="btn" href="https://professional-sites.github.io/base-cabelereiro/" target="_blank" rel="noopener">Ver ideia</a></div>
+    </div>
+  </article>
+  <article class="card">
+    <div class="thumb"><img src="assets/img/ideia-restaurante-FIX.jpg" alt="Restaurante — Cardápio & Reservas" style="width:100%;height:auto;object-fit:cover;"></div>
+    <div class="body">
+      <div class="title">Restaurante — Cardápio & Reservas</div>
+      <p class="desc">Base com cardápio, cupons, reservas e delivery/carrinho. Layout responsivo e focado em usabilidade.</p>
+      <div class="pills"><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JS</span></div>
+      <div style="margin-top:12px"><a class="btn" href="https://professional-sites.github.io/base-restaurante/" target="_blank" rel="noopener">Ver ideia</a></div>
+    </div>
+  </article>
+</div>
+
+  </section>
+
+  <section id="contato" class="container section">
+    <h2>Contato</h2>
+    <p class="small">Vamos construir algo incrível? Fale comigo no WhatsApp ou envie um e-mail.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn" href="https://api.whatsapp.com/send?phone=5541998022655&text=Ol%C3%A1%2C%20vim%20pelo%20portf%C3%B3lio%20e%20quero%20um%20site." target="_blank" rel="noopener">WhatsApp</a>
+      <a class="small" href="mailto:luisedufernandes2@gmail.com">luisedufernandes2@gmail.com</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container cols">
+      <div>
+        <div class="logo">Luis <span class="badge">Eduardo</span> Fernandes</div>
+        <p class="mini">Desenvolvedor Web Full-Stack & Músico — UX/UI, performance e conversão.</p>
+      </div>
+      <div>
+        <div class="mini"><strong>Mapa do site</strong></div>
+        <div class="small"><a href="#inicio">Início</a> · <a href="#sobre">Sobre</a> · <a href="#habilidades">Habilidades</a> · <a href="#projetos">Projetos</a> · <a href="#ideias">Ideias</a> · <a href="#contato">Contato</a></div>
+      </div>
+      <div>
+        <div class="mini"><strong>Contato</strong></div>
+        <div class="small">WhatsApp: <a href="https://api.whatsapp.com/send?phone=5541998022655" target="_blank" rel="noopener">+55 41 99802-2655</a><br/>E-mail: <a href="mailto:luisedufernandes2@gmail.com">luisedufernandes2@gmail.com</a><br/>Curitiba/PR · Brasil</div>
+      </div>
+    </div>
+    <div class="container copy">Política de Privacidade · Termos · © 2025 Luis Eduardo Fernandes</div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
